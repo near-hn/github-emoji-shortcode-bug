@@ -1,6 +1,6 @@
 # Emoji shortcodes at the start of a wrapped line
 
-GitHub does not render an emoji shortcode such as `:ab:` when it starts a line that continues a paragraph after a soft
+As of 2026-12-23, GitHub does not render an emoji shortcode such as `:ab:` when it starts a line that continues a paragraph after a soft
 line break. Other shortcodes later in the same paragraph then fail too, unless an earlier line in the paragraph has
 one. This happens in Markdown files; comments, where a soft line break becomes `<br>`, render every example below.
 
